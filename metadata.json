@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Condicional in Armenian",
+  "description": "Իսպաներենի պայմանական եղանակի (Condicional) տեսություն և 6 ինտերակտիվ խաղեր",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
